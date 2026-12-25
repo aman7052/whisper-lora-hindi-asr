@@ -29,6 +29,11 @@ fine_tunning with LoRA/
     └── README.md
 ```
 
+## Training
+2,115 training utterances, 500 steps, batch size 8, learning rate 1e-3
+LoRA: r=16, alpha=32, dropout 0.05, on q_proj and v_proj
+Trainable parameters: 1,769,472 of 243,504,384 (0.73%)
+
 ## Setup & Training Details
 
 - **Base Model:** `openai/whisper-small` (243,504,384 total parameters)
